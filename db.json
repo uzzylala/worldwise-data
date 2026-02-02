@@ -1,0 +1,148 @@
+{
+  "cities": [
+    {
+      "cityName": "Foggaret Ezzaou",
+      "country": "Algeria",
+      "countryEmoji": "DZ",
+      "date": "2025-12-26T12:21:47.088Z",
+      "notes": "",
+      "position": {
+        "lat": "26.93894088259653",
+        "lng": "4.042968750000001"
+      },
+      "id": 13
+    },
+    {
+      "cityName": "Alia",
+      "country": "Spain",
+      "countryEmoji": "ES",
+      "date": "2025-12-26T12:23:25.554Z",
+      "notes": "",
+      "position": {
+        "lat": "39.37781343683526",
+        "lng": "-5.273437500000001"
+      },
+      "id": 15
+    },
+    {
+      "cityName": "Grebkow",
+      "country": "Poland",
+      "countryEmoji": "PL",
+      "date": "2025-12-26T12:23:31.250Z",
+      "notes": "",
+      "position": {
+        "lat": "52.27761093742256",
+        "lng": "21.972656250000004"
+      },
+      "id": 16
+    },
+    {
+      "cityName": "Oguta",
+      "country": "Nigeria",
+      "countryEmoji": "NG",
+      "date": "2025-12-26T16:06:33.693Z",
+      "notes": "",
+      "position": {
+        "lat": "5.65539184820303",
+        "lng": "6.767578125000001"
+      },
+      "id": 18
+    },
+    {
+      "cityName": "Dimos Kassandra",
+      "country": "Greece",
+      "countryEmoji": "GR",
+      "date": "2025-12-26T16:09:42.839Z",
+      "notes": "",
+      "position": {
+        "lat": "11.523087506868514",
+        "lng": "19.335937500000004"
+      },
+      "id": 20
+    },
+    {
+      "cityName": "Mihalaseni",
+      "country": "Romania",
+      "countryEmoji": "RO",
+      "date": "2025-12-26T16:12:13.756Z",
+      "notes": "",
+      "position": {
+        "lat": "47.885267168135705",
+        "lng": "27.070312500000004"
+      },
+      "id": 21
+    },
+    {
+      "cityName": "Australian Antarctic Territory",
+      "country": "",
+      "countryEmoji": "",
+      "date": "2025-12-26T16:12:36.376Z",
+      "notes": "",
+      "position": {
+        "lat": "-69.33750416493004",
+        "lng": "54.14062500000001"
+      },
+      "id": 22
+    },
+    {
+      "cityName": "Norrkoping",
+      "country": "Sweden",
+      "countryEmoji": "SE",
+      "date": "2025-12-26T16:20:07.527Z",
+      "notes": "",
+      "position": {
+        "lat": "58.7243724891759",
+        "lng": "16.347656250000004"
+      },
+      "id": 24
+    },
+    {
+      "cityName": "Ambositra",
+      "country": "Madagascar",
+      "countryEmoji": "MG",
+      "date": "2025-12-26T16:37:00.654Z",
+      "notes": "",
+      "position": {
+        "lat": "-20.551960442442926",
+        "lng": "47.28515625000001"
+      },
+      "id": 27
+    },
+    {
+      "cityName": "Zouerate",
+      "country": "Mauritania",
+      "countryEmoji": "MR",
+      "date": "2025-12-26T16:38:05.807Z",
+      "notes": "",
+      "position": {
+        "lat": "24.21864471308274",
+        "lng": "-10.898437500000002"
+      },
+      "id": 28
+    },
+    {
+      "cityName": "Kharanaq",
+      "country": "Iran (Islamic Republic of)",
+      "countryEmoji": "IR",
+      "date": "2025-12-26T16:42:04.490Z",
+      "notes": "",
+      "position": {
+        "lat": "32.7262247431104",
+        "lng": "55.54687500000001"
+      },
+      "id": 29
+    },
+    {
+      "cityName": "Arlit",
+      "country": "Niger (the)",
+      "countryEmoji": "NE",
+      "date": "2025-12-26T16:48:56.851Z",
+      "notes": "",
+      "position": {
+        "lat": "21.65857573409593",
+        "lng": "9.492187500000002"
+      },
+      "id": 30
+    }
+  ]
+}
